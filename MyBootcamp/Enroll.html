@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enrollment</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #eef2f3;
+      color: #333;
+    }
+
+   
+    .navbar {
+      background-color: #203a43;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-brand {
+      color: white;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    .nav-toggle {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+      display: none;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .nav-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #203a43;
+        margin-top: 1rem;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .nav-links li {
+        padding: 0.5rem 0;
+        text-align: center;
+      }
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background-color: #00cccc;
+      color: white;
+    }
+
+    .form-section {
+      max-width: 600px;
+      margin: 2rem auto;
+      background-color: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 0.75rem;
+      margin: 0.5rem 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background-color: #203a43;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .details {
+      max-width: 600px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+
+    .details a {
+      color: #00cccc;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar"> 
+    <div class="nav-brand">Siyafunda Bootcamp</div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="CurriculumPage.html">Curriculum</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="Projects.html">Projects</a></li>
+      <li><a href="Enroll.html">Enroll</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Enrollment Form</h1>
+    <p>Register now to join our upcoming bootcamp sessions!</p>
+  </header>
+
+  <div class="form-section">
+    <form>
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <input type="text" placeholder="School Name" required />
+      <input type="number" placeholder="Age" required />
+
+      <h3>Tell Us About Yourself</h3>
+      <textarea rows="4" placeholder="What motivates you to join this bootcamp?" required></textarea>
+      <textarea rows="4" placeholder="Do you have any coding or tech background?" required></textarea>
+      <textarea rows="4" placeholder="Tell us a bit about yourself (interests, goals, etc.)" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <div class="details">
+    <h3>Program Details</h3>
+    <p><strong>Schedule:</strong> 8-week program, 3 sessions/week</p>
+    <p><strong>Fees:</strong> Free for public schools, R500 for private institutions</p>
+    <p><strong>Requirements:</strong> Access to a computer and internet</p>
+    <p><a href="docs/BootcampBrochure.pdf" download>Download Brochure (PDF)</a></p>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('navMenu');
+      menu.classList.toggle('show');
+    }
+  </script>
+
+</body>
+</html>

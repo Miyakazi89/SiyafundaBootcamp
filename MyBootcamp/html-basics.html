@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 1: HTML Basics</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    .navbar {
+      background-color: #203a43;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-brand {
+      color: white;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    .nav-toggle {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+      display: none;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .nav-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #203a43;
+        margin-top: 1rem;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .nav-links li {
+        padding: 0.5rem 0;
+        text-align: center;
+      }
+    }
+
+    header {
+      background-color: #00cccc;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .content {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1rem;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #203a43;
+    }
+
+    pre {
+      background-color: #eee;
+      padding: 1rem;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+
+ .video-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.video-row iframe {
+  flex: 1 1 300px;
+  max-width: 32%;
+  height: 200px;
+  border: none;
+}
+
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #203a43;
+      color: white;
+      margin-top: 2rem;
+    }
+
+    a.download {
+      color: #00cccc;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">Bootcamp</div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="CurriculumPage.html">Curriculum</a></li>
+      <li><a href="Projects.html">Projects</a></li>
+      <li><a href="Enroll.html">Enroll</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Week 1: HTML Basics</h1>
+    <p>Learn how to structure web pages using semantic HTML.</p>
+  </header>
+
+  <div class="content">
+    <h2>📚 Learning Outcomes</h2>
+    <ul>
+      <li>Understand basic HTML tags and structure</li>
+      <li>Use semantic elements like &lt;header&gt;, &lt;main&gt;, &lt;footer&gt;</li>
+      <li>Create a simple personal webpage</li>
+    </ul>
+
+    <h2>🛠 Sample Code</h2>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;My Portfolio&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;header&gt;&lt;h1&gt;Welcome to My Page&lt;/h1&gt;&lt;/header&gt;
+    &lt;main&gt;
+      &lt;p&gt;I am learning HTML!&lt;/p&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;&lt;p&gt;Contact: me@example.com&lt;/p&gt;&lt;/footer&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+
+    <h2>🎯 Project</h2>
+    <p>Create a personal portfolio page with your name, a short bio, and contact info using only HTML.</p>
+
+    <h2>🎥 Tutorial Videos</h2>
+    <p>Watch these beginner-friendly HTML tutorials to reinforce your learning:</p>
+
+<div class="video-row">
+  <iframe src="https://www.youtube.com/embed/qz0aGYrrlhU" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/MDLn5-zSQQI" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/FQdaUv95mR8" allowfullscreen></iframe>
+</div>
+
+<h2>📄 Downloadable Resources</h2> <ul> <li><a href="docs/html-basics-notes.pdf" class="download" download>Download HTML Basics Notes (PDF)</a></li> <li><a href="docs/html-exercises.pdf" class="download" download>Download Practice Exercises (PDF)</a></li> </ul> </div>
+<h2>🧠 Quick Quiz</h2>
+<label>
+  <input type="checkbox" id="show-quiz" onchange="toggleQuiz()"> Show Quiz
+</label>
+
+<div id="quiz-container" style="display: none; margin-top: 1rem;">
+  <form id="quiz-form">
+    <p>1. What does HTML stand for?</p>
+    <label><input type="radio" name="q1" value="a"> Hyper Text Markup Language</label><br>
+    <label><input type="radio" name="q1" value="b"> Home Tool Markup Language</label><br>
+    <label><input type="radio" name="q1" value="c"> Hyperlinks and Text Markup Language</label><br><br>
+
+    <p>2. Which tag is used to create a hyperlink?</p>
+    <label><input type="radio" name="q2" value="a">&lt;link&gt;</label><br>
+    <label><input type="radio" name="q2" value="b">&lt;a&gt;</label><br>
+    <label><input type="radio" name="q2" value="c">&lt;href&gt;</label><br><br>
+
+    <p>3. Which tag defines the largest heading?</p>
+    <label><input type="radio" name="q3" value="a">&lt;h6&gt;</label><br>
+    <label><input type="radio" name="q3" value="b">&lt;h1&gt;</label><br>
+    <label><input type="radio" name="q3" value="c">&lt;head&gt;</label><br><br>
+
+    <p>4. What tag is used to insert an image?</p>
+    <label><input type="radio" name="q4" value="a">&lt;img&gt;</label><br>
+    <label><input type="radio" name="q4" value="b">&lt;src&gt;</label><br>
+    <label><input type="radio" name="q4" value="c">&lt;image&gt;</label><br><br>
+
+    <p>5. Which tag is used to create a list item?</p>
+    <label><input type="radio" name="q5" value="a">&lt;li&gt;</label><br>
+    <label><input type="radio" name="q5" value="b">&lt;ul&gt;</label><br>
+    <label><input type="radio" name="q5" value="c">&lt;list&gt;</label><br><br>
+
+    <button type="button" onclick="checkQuiz()">Submit Answers</button>
+    <button type="button" onclick="retakeQuiz()">Retake Quiz</button>
+  </form>
+  <p id="quiz-result" style="margin-top: 1rem; font-weight: bold;"></p>
+  <div id="quiz-explanation" style="margin-top: 1rem;"></div>
+  <p>Your last score: <span id="last-score"></span></p>
+</div>
+
+
+
+<script>
+  function checkQuiz() {
+    const answers = {
+      q1: 'a',
+      q2: 'b',
+      q3: 'b',
+      q4: 'a',
+      q5: 'a'
+    };
+
+    const explanations = {
+      q1: 'HTML stands for Hyper Text Markup Language.',
+      q2: 'The <a> tag is used to create hyperlinks.',
+      q3: 'The <h1> tag is the largest heading tag.',
+      q4: 'The <img> tag is used to display images on a webpage.',
+      q5: 'The <li> tag is used to define individual items in a list.'
+    };
+
+    let score = 0;
+    let feedback = '';
+
+    for (let key in answers) {
+      const selected = document.querySelector(`input[name="${key}"]:checked`);
+      const questionNum = key.slice(1);
+      if (selected) {
+        if (selected.value === answers[key]) {
+          score++;
+          feedback += `✅ Question ${questionNum}: Correct! ${explanations[key]}<br>`;
+        } else {
+          feedback += `❌ Question ${questionNum}: Incorrect. ${explanations[key]}<br>`;
+        }
+      } else {
+        feedback += `⚠️ Question ${questionNum}: You didn’t select an answer.<br>`;
+      }
+    }
+
+    document.getElementById('quiz-result').textContent = `You scored ${score}/5.`;
+    document.getElementById('quiz-explanation').innerHTML = feedback;
+    localStorage.setItem('htmlWeek1Score', score);
+    document.getElementById('last-score').textContent = score;
+  }
+
+  function retakeQuiz() {
+    document.getElementById('quiz-form').reset();
+    document.getElementById('quiz-result').textContent = '';
+    document.getElementById('quiz-explanation').innerHTML = '';
+  }
+
+  function toggleQuiz() {
+    const quizBox = document.getElementById('quiz-container');
+    quizBox.style.display = document.getElementById('show-quiz').checked ? 'block' : 'none';
+    document.getElementById('last-score').textContent = localStorage.getItem('htmlWeek1Score') || 'Not attempted yet';
+  }
+
+  function toggleMenu() {
+    const menu = document.getElementById('navMenu');
+    menu.classList.toggle('show');
+  }
+</script>
+

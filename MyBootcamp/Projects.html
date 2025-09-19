@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Projects</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    /* Responsive Navbar Styles */
+    .navbar {
+      background-color: #203a43;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-brand {
+      color: white;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    .nav-toggle {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+      display: none;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .nav-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #203a43;
+        margin-top: 1rem;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .nav-links li {
+        padding: 0.5rem 0;
+        text-align: center;
+      }
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background-color: #00cccc;
+      color: white;
+    }
+
+    .project {
+      max-width: 800px;
+      margin: 2rem auto;
+      background-color: white;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .project img {
+      max-width: 100%;
+      border-radius: 5px;
+    }
+
+    .project h3 {
+      margin-top: 1rem;
+    }
+
+    .project a {
+      color: #203a43;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">Siyafunda Bootcamp</div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="CurriculumPage.html">Curriculum</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="Projects.html">Projects</a></li>
+      <li><a href="Enroll.html">Enroll</a></li>
+      <li><a href="contactus.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Student & Sample Projects</h1>
+    <p>Explore what our learners and instructors have built!</p>
+  </header>
+
+  <div class="project">
+    <img src="images/weather-app.png" alt="Weather App Screenshot" />
+    <h3>Weather App</h3>
+    <p>A simple weather dashboard using HTML, CSS, and JavaScript with OpenWeather API.</p>
+    <a href="https://github.com/yourusername/weather-app" target="_blank">View on GitHub</a>
+  </div>
+
+  <div class="project">
+    <img src="images/banking-app.png" alt="Banking App Screenshot" />
+    <h3>Banking System</h3>
+    <p>Backend banking system built with Java and SQL for managing accounts and transactions.</p>
+    <a href="https://github.com/yourusername/banking-app" target="_blank">View on GitHub</a>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('navMenu');
+      menu.classList.toggle('show');
+    }
+  </script>
+
+</body>
+</html>
